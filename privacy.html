@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for cagelore, a personal owner-operated video tool.">
+<title>Privacy policy — cagelore</title>
+<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.65;color:#222}a{color:#0645ad}h1,h2{line-height:1.25}</style>
+</head>
+<body>
+<header><a href="./">cagelore home</a> · <a href="./terms.html">Terms</a></header>
+<main>
+<h1>Privacy policy</h1>
+<p>Published June 19, 2025. This policy describes <strong>cagelore</strong>, a personal, owner-operated Mac tool. It has no visitor accounts or signup.</p>
+<h2>What the tool does</h2>
+<p>The owner uses it to prepare and review short MMA-history videos and manage uploads to the owner's own social accounts. It can check a YouTube channel connection and upload a video with metadata; optionally connect a Meta Page and Instagram professional account to upload Reels; and optionally authorize TikTok to transfer a video to the owner's TikTok inbox. TikTok authorization does not automatically publish a public post. The owner finishes and chooses whether to post in TikTok.</p>
+<h2>Information and storage</h2>
+<p>Local files and a SQLite database on the owner's Mac can contain OAuth credentials, selected video and media files, captions and descriptions, source/story data, schedules, account identifiers, upload or publish IDs, URLs, errors, and status. OAuth credentials are stored in local application-support files. Platform services receive the credentials needed for their APIs and the selected uploads and descriptions required for each operation. TikTok inbox uploads use its upload API; cagelore does not send a caption through that upload flow.</p>
+<p>Separately, public-source story prompts may be processed by a script provider configured by the owner, such as Claude, Codex, or Ollama. Social-account credentials are not story prompts. No data is sold and cagelore does not use advertising. Platform services and configured providers handle requests under their own terms and privacy practices. Hosting and login providers may log requests and use cookies. This site adds no tracking scripts.</p>
+<h2>Retention and removal</h2>
+<p>During scheduled runs, local MP4 files for completed videos are cleaned up after 30 days from the latest post update. Other records and credentials remain until the owner removes them; this is not automatic deletion of all data.</p>
+<p>To stop access, revoke cagelore in the connected-app/security settings of the relevant platform. To remove a saved platform login, remove that platform's relevant file from <code>~/Library/Application Support/cagelore/secrets/</code>. To purge local app data, stop scheduling cagelore and remove its local application data. Copies already delivered to a platform must be deleted separately there.</p>
+<h2>Google services</h2>
+<p>Use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy, including Limited Use</a>. See also <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://security.google.com/settings/security/permissions">Google account permissions</a>.</p>
+<h2>Contact</h2>
+<p>Questions or privacy requests: <a href="https://github.com/Dogcube51/cagelore-site/issues">open a GitHub issue</a>. Do not include personal details, passwords, tokens, or other secrets.</p>
+</main>
+<footer><p><a href="./terms.html">Terms of service</a> · <a href="./">Home</a></p></footer>
+</body>
+</html>
